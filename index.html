@@ -231,6 +231,8 @@ const TOPICS = [
     desc: "Rol, bağlam, görev ve kısıt; 4 adımlı prompt kurgusu ve tersine mühendislik." },
   { id: "bilgi", title: "YZ ile Bilgi Yönetimi", file: "sorular-bilgi.csv", store: "yz-test-bilgi-v1", ev: "bilgi-",
     desc: "Yapılandırılmış özetleme, basitleştirme, Feynman tekniği, kavram haritası ve çapraz kontrol." },
+  { id: "etik", title: "YZ Etiği, Gizlilik ve Güvenlik", file: "sorular-etik.csv", store: "yz-test-etik-v1", ev: "etik-",
+    desc: "Algoritmik önyargı, şeffaflık, hesap verilebilirlik, KVKK, veri anonimleştirme ve prompt enjeksiyonu." },
 ];
 const topic = TOPICS.find(t => t.id === new URLSearchParams(location.search).get("konu"));
 const STORE = topic ? topic.store : "";
